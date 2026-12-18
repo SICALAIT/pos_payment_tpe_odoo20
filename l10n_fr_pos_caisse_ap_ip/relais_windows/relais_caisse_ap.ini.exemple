@@ -1,0 +1,17 @@
+; Reglages du relais Caisse-AP. Fichier utilise : relais_caisse_ap.ini.
+; Apres une modification, redemarrez l'ordinateur (ou voir LISEZMOI.txt).
+
+[relais]
+; Port d'ecoute, uniquement sur cet ordinateur (127.0.0.1).
+port = 8099
+
+; Adresses Odoo autorisees a utiliser le relais, separees par des virgules.
+; Pour les changer, le plus simple est de relancer RelaisCaisseAP-Setup.exe.
+; Exemple : https://sicalait.odoo.com, http://172.17.240.172:8069
+origines_autorisees =
+
+; Reseaux dans lesquels les terminaux de paiement peuvent se trouver.
+destinations_autorisees = 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16
+
+; Attente maximale de la reponse du terminal, en secondes.
+delai_max_tpe = 180

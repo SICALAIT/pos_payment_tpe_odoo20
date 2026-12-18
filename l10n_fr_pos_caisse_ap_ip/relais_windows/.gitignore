@@ -1,0 +1,3 @@
+# Fabrique par construction/construire.sh (8 Mo) : a copier sur les caisses, pas dans git.
+RelaisCaisseAP-Setup.exe
+__pycache__/

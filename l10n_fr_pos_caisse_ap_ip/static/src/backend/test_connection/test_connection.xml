@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="l10n_fr_pos_caisse_ap_ip.CaisseApTestConnection">
+        <button
+            type="button"
+            class="btn btn-secondary o_caisse_ap_test_connection"
+            t-on-click.stop="this.onClick"
+        >
+            Test connection
+        </button>
+    </t>
+</templates>

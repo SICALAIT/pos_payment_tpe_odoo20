@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.oca.payment.terminal</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95" />
+        <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='pos_payment_terminals_section']" position="inside">
+                <setting
+                    id="oca_payment_terminal_setting"
+                    string="OCA Payment Terminal"
+                    help="Card reader / check printer through pywebdriver or POSBox"
+                >
+                    <field name="pos_iface_payment_terminal" />
+                    <div class="content-group mt16" invisible="not pos_iface_payment_terminal">
+                        <div class="row mt8">
+                            <label for="pos_oca_payment_terminal_proxy_url" class="col-lg-4 o_light_label" />
+                            <field
+                                name="pos_oca_payment_terminal_proxy_url"
+                                placeholder="http://192.168.1.50:8069"
+                            />
+                        </div>
+                        <div class="row mt8">
+                            <label for="pos_oca_payment_terminal_use_lna" class="col-lg-4 o_light_label" />
+                            <field name="pos_oca_payment_terminal_use_lna" />
+                        </div>
+                        <div class="row mt8">
+                            <label for="pos_payment_terminal_hide_back_btn" class="col-lg-4 o_light_label" />
+                            <field name="pos_payment_terminal_hide_back_btn" />
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

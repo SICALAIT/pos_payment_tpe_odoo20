@@ -1,0 +1,34 @@
+# Copyright 2014-2020 Aurélien DUMAINE
+# Copyrght 2015-2020 Akretion (http://www.akretion.com/)
+# @author: Alexis de Lattre <alexis.delattre@akretion.com>
+# License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
+
+{
+    "name": "POS Payment Terminal",
+    "version": "20.0.1.0.0",
+    "category": "Sales/Point of Sale",
+    "summary": "Point of sale: support generic payment terminal",
+    "author": (
+        "Aurélien DUMAINE,"
+        "GRAP,"
+        "Akretion,"
+        "ACSONE SA/NV,"
+        "Odoo Community Association (OCA)"
+    ),
+    "website": "https://github.com/OCA/pos",
+    "license": "AGPL-3",
+    "depends": ["point_of_sale"],
+    "data": [
+        "views/pos_payment_method.xml",
+        "views/res_config_settings_views.xml",
+    ],
+    "assets": {
+        "point_of_sale._assets_pos": [
+            "pos_payment_terminal/static/src/**/*",
+        ],
+        "web.assets_unit_tests": [
+            "pos_payment_terminal/static/tests/unit/**/*",
+        ],
+    },
+    "installable": True,
+}
